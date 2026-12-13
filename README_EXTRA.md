@@ -7,3 +7,6 @@ Archivos de más de 95 MB: partidos en trozos `.partNN` de 90 MiB (se unen con `
 
 - Archivos de este lote: 197 de 197 (2.07 GB)
 - Fallos de descarga: 0
+
+## Mods de terreno (LCT, Crusade Map Imperial Factory / Hive city walls, Map Layouts)
+111 de 111 archivos de este lote en `x/`, índices desde 30000, listados en `index_mods_terreno.json`. Fallos de descarga: 0.
